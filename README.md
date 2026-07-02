@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi 👋, I'm Om Tiwari
 
-<!--
-**CodeWithOm06/CodeWithOm06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI & ML) Student
 
-Here are some ideas to get you started:
+💻 Python Developer | AI/ML Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning:
+- Python
+- Machine Learning
+- Data Structures & Algorithms
+- SQL
+
+🚀 Interests:
+- Artificial Intelligence
+- Machine Learning
+- Open Source
+- Backend Development
+
+## 🛠️ Tech Stack
+- Python
+- SQL
+- Git & GitHub
+- VS Code
+
+📫 Let's connect and build amazing projects together!
